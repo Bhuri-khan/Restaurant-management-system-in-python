@@ -45,11 +45,8 @@ class Billing:
                             return
 
                         quantity = int(input("Enter Quantity: "))
-
                         item_total = price * quantity
-
                         total_amount += item_total
-
                         bill_data.append({
                             "category": item["category"],
                             "food_name": item["food_name"],
