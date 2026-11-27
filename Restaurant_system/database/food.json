@@ -1,0 +1,330 @@
+[
+    {
+        "id": "8e7f",
+        "category": "Breakfast",
+        "food_name": "poha",
+        "full_price": 40,
+        "half_price": 20,
+        "date_time": "2026-11-19 11:46:55.317560"
+    },
+    {
+        "id": "93fa",
+        "category": "Breakfast",
+        "food_name": "alooparatha",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 11:46:55.317560"
+    },
+    {
+        "id": "a002",
+        "category": "Breakfast",
+        "food_name": "masaladosa",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 11:46:55.317560"
+    },
+    {
+        "id": "58f5",
+        "category": "Breakfast",
+        "food_name": "pasta",
+        "full_price": 60,
+        "half_price": 30,
+        "date_time": "2026-11-19 11:48:27.652582"
+    },
+    {
+        "id": "ae63",
+        "category": "Breakfst ",
+        "food_name": "paneerparatha",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 11:59:54.336947"
+    },
+    {
+        "id": "044b",
+        "category": "Breakfast",
+        "food_name": "masaladosa",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 12:00:27.886163"
+    },
+    {
+        "id": "825d",
+        "category": "Breakfast",
+        "food_name": "idlisambhar",
+        "full_price": 60,
+        "half_price": 30,
+        "date_time": "2026-11-19 12:01:21.255532"
+    },
+    {
+        "id": "402f",
+        "category": "Breakfast",
+        "food_name": "cholebhature",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 12:02:23.212455"
+    },
+    {
+        "id": "5553",
+        "category": "Breakfast",
+        "food_name": "vegsandwich",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 12:03:21.003436"
+    },
+    {
+        "id": "9813",
+        "category": "Breakfast",
+        "food_name": "biryani",
+        "full_price": 150,
+        "half_price": 75,
+        "date_time": "2026-11-19 12:04:00.650350"
+    },
+    {
+        "id": "1c2a",
+        "category": "lunch",
+        "food_name": "vegbiryani",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 12:06:32.050485"
+    },
+    {
+        "id": "4fd8",
+        "category": "lunch",
+        "food_name": "dalfry",
+        "full_price": 90,
+        "half_price": 45,
+        "date_time": "2026-11-19 12:06:59.523316"
+    },
+    {
+        "id": "d9cd",
+        "category": "lunch",
+        "food_name": "daltadka",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:08:52.818629"
+    },
+    {
+        "id": "4a4a",
+        "category": "lunch",
+        "food_name": "paneerbutter",
+        "full_price": 180,
+        "half_price": 90,
+        "date_time": "2026-11-19 12:09:35.359165"
+    },
+    {
+        "id": "3d6b",
+        "category": "lunch",
+        "food_name": "mixveg",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:11:10.290131"
+    },
+    {
+        "id": "2595",
+        "category": "lunch",
+        "food_name": "aloogobhi",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 12:12:01.211718"
+    },
+    {
+        "id": "b9d1",
+        "category": "lunch",
+        "food_name": "cholemasala",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:13:37.956469"
+    },
+    {
+        "id": "788b",
+        "category": "lunch",
+        "food_name": "chickenbiryani",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:14:03.616037"
+    },
+    {
+        "id": "a11b",
+        "category": "lunch",
+        "food_name": "vegpulao",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:14:39.496600"
+    },
+    {
+        "id": "e92e",
+        "category": "Dinner",
+        "food_name": "dalmakhani",
+        "full_price": 140,
+        "half_price": 70,
+        "date_time": "2026-11-19 12:16:07.296459"
+    },
+    {
+        "id": "8bfb",
+        "category": "Dinner",
+        "food_name": "palakpaneer ",
+        "full_price": 140,
+        "half_price": 70,
+        "date_time": "2026-11-19 12:17:08.726106"
+    },
+    {
+        "id": "e537",
+        "category": "Dinner",
+        "food_name": "kadaipaneer",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:18:28.959957"
+    },
+    {
+        "id": "bd72",
+        "category": "Dinner",
+        "food_name": "malaikopta",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 12:20:08.040604"
+    },
+    {
+        "id": "afbf",
+        "category": "Dinner",
+        "food_name": "butterchicken",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:21:07.826418"
+    },
+    {
+        "id": "c425",
+        "category": "Dinner",
+        "food_name": "chickencurry",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:24:26.232179"
+    },
+    {
+        "id": "bd11",
+        "category": "Dinner",
+        "food_name": "specialdinner",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:25:33.136590"
+    },
+    {
+        "id": "cdcc",
+        "category": "Dinner",
+        "food_name": "chickenchangezi",
+        "full_price": 140,
+        "half_price": 70,
+        "date_time": "2026-11-19 12:26:45.560439"
+    },
+    {
+        "id": "cde6",
+        "category": "Dinner ",
+        "food_name": "korma",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 12:28:16.458077"
+    },
+    {
+        "id": "1968",
+        "category": "Breakfast",
+        "food_name": "chowmeen",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 15:01:35.728860"
+    },
+    {
+        "id": "9a54",
+        "category": "Dinner",
+        "food_name": "chowmeen",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 15:50:16.433455"
+    },
+    {
+        "id": "789d",
+        "category": "Desert ",
+        "food_name": "choclatebrownie",
+        "full_price": 120,
+        "half_price": 60,
+        "date_time": "2026-11-19 21:40:32.376941"
+    },
+    {
+        "id": "30d3",
+        "category": "Desert",
+        "food_name": "Gulaabjamun",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 21:42:10.387539"
+    },
+    {
+        "id": "a78a",
+        "category": "Desert ",
+        "food_name": "vanillaicecream",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 21:43:02.462625"
+    },
+    {
+        "id": "3eef",
+        "category": "Desert ",
+        "food_name": "Rasmalai",
+        "full_price": 90,
+        "half_price": 45,
+        "date_time": "2026-11-19 21:44:04.119735"
+    },
+    {
+        "id": "8c83",
+        "category": "Desert ",
+        "food_name": "kulfi",
+        "full_price": 80,
+        "half_price": 40,
+        "date_time": "2026-11-19 21:45:16.358111"
+    },
+    {
+        "id": "1e0d",
+        "category": "Desert",
+        "food_name": "shahitukda",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 21:46:20.128445"
+    },
+    {
+        "id": "0c13",
+        "category": "Desert ",
+        "food_name": "moongdaalhalwa",
+        "full_price": 150,
+        "half_price": 75,
+        "date_time": "2026-11-19 21:49:54.032000"
+    },
+    {
+        "id": "9785",
+        "category": "Desert",
+        "food_name": "Rabrifalooda",
+        "full_price": 140,
+        "half_price": 70,
+        "date_time": "2026-11-19 21:50:22.257575"
+    },
+    {
+        "id": "fb87",
+        "category": "Desert ",
+        "food_name": "kheer",
+        "full_price": 100,
+        "half_price": 50,
+        "date_time": "2026-11-19 21:52:18.519247"
+    },
+    {
+        "uid": "0258",
+        "category": "Desert",
+        "food_name": "mangokulfi",
+        "full_price": "100",
+        "half_price": "50",
+        "date_time": "2026-11-20 15:20:01.993029"
+    },
+    {
+        "uid": "3b6d",
+        "category": "Breakfast",
+        "food_name": "Idli",
+        "full_price": "60",
+        "half_price": "35",
+        "date_time": "2026-11-26 11:50:38.390796"
+    }
+]

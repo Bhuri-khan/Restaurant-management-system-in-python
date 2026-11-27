@@ -1,0 +1,84 @@
+[2026-11-17 10:50:32.314298] [ERROR] - Name - invalid your name 
+[2026-11-17 11:40:47.034581] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.687303] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.688522] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.689585] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.698816] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.699488] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.700176] [ERROR] - Name - Invalid Your Name 
+[2026-11-17 11:52:19.700742] [ERROR] - Name - Invalid Your Name 
+[2026-11-18 20:44:22.131902] [ERROR] Update  - staff.json: File  id not found
+[2026-11-19 22:22:45.824123] [ERROR] - email - Invalid Your    Email 
+[2026-11-19 22:22:46.383179] [ERROR] - email - Invalid Your    Email 
+[2026-11-19 22:22:47.303922] [ERROR] - email - Invalid Your    Email 
+[2026-11-20 15:04:25.779777] [ERROR] - food_name - invalid your food_name 
+[2026-11-21 12:17:32.067018] [ERROR] -  Table Added in Successfully. Medium
+[2026-11-21 12:18:41.202314] [ERROR] -  Table Added in Successfully. Big
+[2026-11-21 12:19:45.635882] [ERROR] -  Table Added in Successfully. Small
+[2026-11-21 12:30:01.951349] [ERROR] -  Table Added in Successfully. Medium
+[2026-11-21 21:15:29.728086] [ERROR] - View Bills - billing.json: Bill Data is not found
+[2026-11-21 21:45:18.525663] [ERROR] - View Bills - billing.json: Bill Data is not found
+[2026-11-21 21:46:02.447036] [ERROR] - View Bills - billing.json: Bill Data is not found
+[2026-11-21 21:50:54.830326] [ERROR] - View Bills - billing.json: Bill Data is not found
+[2026-11-22 19:13:06.593813] [ERROR] - Create Order - Food Added Successfully
+[2026-11-22 19:13:09.375055] [ERROR] - Order Create Successful - 88E8FBEF
+[2026-11-22 19:19:52.733788] [ERROR] - Password - Minimum 6 Characters Required
+[2026-11-22 19:20:34.116710] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-22 20:49:33.277120] [ERROR] -  Table Added in Successfully. Big
+[2026-11-22 21:26:39.976161] [ERROR] - Delete Inventory - Inventory Delete Successful
+[2026-11-23 07:50:17.303505] [ERROR] - Search Bill - Bill Data is not found
+[2026-11-23 07:57:37.081687] [ERROR] - Search Bill - Bill Data is not found
+[2026-11-23 08:05:08.812956] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 08:05:56.221707] [ERROR] - Search Bill - Bill Data is not found
+[2026-11-23 08:06:03.929077] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 08:06:18.956138] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 08:16:14.686360] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 08:21:20.749745] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 08:23:12.078411] [ERROR] - Update customer_name - customer_name - Alpha Value Only
+[2026-11-23 10:34:56.466474] [ERROR] - Email - Invalid Your Email
+[2026-11-23 10:38:41.904777] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-23 10:38:48.752009] [ERROR] - Email - Invalid Your Email
+[2026-11-23 10:44:15.544438] [ERROR] - Create Order - Table Already Booked
+[2026-11-23 11:18:59.730408] [ERROR] - email - Invalid Your    Email 
+[2026-11-23 15:24:48.505210] [ERROR] - Create Order - Invalid Table ID
+[2026-11-23 15:25:26.108021] [ERROR] - Create Order - Customer Name - Alpha Value Only
+[2026-11-23 15:25:49.934812] [ERROR] - Create Order - Invalid Table ID
+[2026-11-23 15:26:33.551316] [ERROR] - Create Order - Food Added Successfully
+[2026-11-23 15:26:37.053648] [ERROR] - Order Create Successful - 1E7C5EE7
+[2026-11-23 15:28:31.464057] [ERROR] - Email - Invalid Your Email
+[2026-11-23 20:35:47.617959] [ERROR] - Order Create Successful - EF8543E3
+[2026-11-23 20:58:07.524140] [ERROR] - Invalid Table ID
+[2026-11-23 20:58:27.266341] [ERROR] - Invalid Table ID
+[2026-11-24 12:22:40.633673] [ERROR] - Email - Invalid Your Email
+[2026-11-24 12:25:54.351040] [ERROR] - email - Invalid Your    Email 
+[2026-11-24 12:25:58.581616] [ERROR] - email - Invalid Your    Email 
+[2026-11-24 20:49:46.416955] [ERROR] - Add Table - Table Type - Maximum 3 Character Allow
+[2026-11-24 20:50:03.896446] [ERROR] -  Table Added in Successfully. Small
+[2026-11-24 20:51:09.012989] [ERROR] -  Table Added in Successfully. Big
+[2026-11-24 20:52:08.810247] [ERROR] - 'charmap' codec can't encode character '\u20b9' in position 0: character maps to <undefined>
+[2026-11-24 20:52:59.266153] [ERROR] - Invalid Table ID
+[2026-11-24 20:53:13.621342] [ERROR] - Invalid Table ID
+[2026-11-25 10:36:33.018074] [ERROR] -  Table Added in Successfully. Small
+[2026-11-25 11:00:55.811374] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:01:00.437840] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:01:04.698836] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:02:06.695756] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:02:18.302940] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:02:25.473841] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:02:54.608767] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:03:46.616786] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:03:50.882037] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:03:55.003025] [ERROR] - Table Booking - Invalid Time
+[2026-11-25 11:06:18.057899] [ERROR] - Table Booking - list indices must be integers or slices, not str
+[2026-11-25 11:09:41.070248] [ERROR] - Table Booking - list indices must be integers or slices, not str
+[2026-11-25 11:13:31.055567] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-25 11:15:30.464638] [Error] - Table Booking - Table Booked Successful
+[2026-11-26 11:12:49.839872] [ERROR] - Email - Invalid Your Email
+[2026-11-26 11:18:57.573698] [ERROR] - Delete Bill - bill.json: File is not found
+[2026-11-26 12:10:26.547357] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-26 12:10:56.949585] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-26 12:15:07.395690] [ERROR] - Admin Login - Invalid Email And Password
+[2026-11-26 20:38:47.861387] [ERROR] - Order Create Successful - 8DE729E5
+[2026-11-27 10:43:34.840172] [ERROR] - Name - invalid your name 
+[2026-11-27 10:50:14.671349] [ERROR] -  Table Added in Successfully. Small
+[2026-11-27 10:52:18.813411] [ERROR] - Order Create Successful - EEC48B04
