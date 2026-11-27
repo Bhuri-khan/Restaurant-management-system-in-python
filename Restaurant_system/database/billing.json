@@ -1,0 +1,42 @@
+[
+    {
+        "bill_id": 1,
+        "customer_name": "bhuri",
+        "table_id": "f1b4",
+        "order_items": [
+            {
+                "category": "breakfast",
+                "food_name": "pasta",
+                "price": 60.0,
+                "quantity": 2,
+                "total_amount": 120.0
+            }
+        ],
+        "discount": 5.0,
+        "gst": 5,
+        "total_amount": 119.7,
+        "payment_status": "Paid",
+        "date": "21-11-2026",
+        "time": "09:56 PM"
+    },
+    {
+        "bill_id": 2,
+        "customer_name": "nisha",
+        "table_id": "b25b",
+        "order_items": [
+            {
+                "category": "lunch",
+                "food_name": "veg biryani",
+                "price": 100.0,
+                "quantity": 2,
+                "total_amount": 200.0
+            }
+        ],
+        "discount": 5.0,
+        "gst": 5,
+        "total_amount": 199.5,
+        "payment_status": "Paid",
+        "date": "21-11-2026",
+        "time": "09:59 PM"
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "uid": "9caf",
+        "name": "danish",
+        "email": "danish@gmail.com",
+        "password": "1234567",
+        "date_time": "2026-11-23 12:00:57.845356",
+        "role": "staff"
+    },
+    {
+        "uid": "520c",
+        "name": "nisha",
+        "email": "nisha@gmail.com",
+        "password": "12345678",
+        "date_time": "2026-11-27 10:43:07.605014",
+        "role": "staff"
+    },
+    {
+        "uid": "25c7",
+        "name": "yesna",
+        "email": "yesna@gmail.com",
+        "password": "98870801",
+        "date_time": "2026-11-27 10:44:48.501036",
+        "role": "staff"
+    }
+]

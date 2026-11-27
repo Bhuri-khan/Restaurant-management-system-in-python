@@ -1,0 +1,26 @@
+[
+    {
+        "inventory_id": "fe60",
+        "inventory_name": "Maida",
+        "inventory_catetory": "Grains",
+        "inventory_unit": "10kg",
+        "inventory_price": 40.0,
+        "inventory_time": "2026-11-22 17:28:37.084766"
+    },
+    {
+        "inventory_id": "5e82",
+        "inventory_name": "rice",
+        "inventory_catetory": "grain",
+        "inventory_unit": "10",
+        "inventory_price": 100.0,
+        "inventory_time": "2026-11-24 11:14:49.191666"
+    },
+    {
+        "inventory_id": "0cd9",
+        "inventory_name": "pomegrnate",
+        "inventory_catetory": "fruits",
+        "inventory_unit": "5kg",
+        "inventory_price": 90.0,
+        "inventory_time": "2026-11-24 11:16:17.584876"
+    }
+]

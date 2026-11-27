@@ -1,0 +1,61 @@
+{
+    "Small": [
+        {
+            "table_id": "5cee",
+            "table_type": "Small",
+            "table_capacity": 2,
+            "status": "Booked"
+        },
+        {
+            "table_id": "4213",
+            "table_type": "Small",
+            "table_capacity": 6,
+            "status": "Booked",
+            "date": "2026-11-24 20:50:03.892369"
+        },
+        {
+            "table_id": "b8e6",
+            "table_type": "Small",
+            "table_capacity": 4,
+            "status": "Available",
+            "date": "2026-11-25 10:36:33.006537"
+        },
+        {
+            "table_id": "dd54",
+            "table_type": "Small",
+            "table_capacity": 4,
+            "status": "Booked",
+            "date": "2026-11-27 10:50:14.659912"
+        }
+    ],
+    "Medium": [
+        {
+            "table_id": "f1b4",
+            "table_type": "Medium",
+            "table_capacity": 6,
+            "status": "Available"
+        },
+        {
+            "table_id": "b25b",
+            "table_type": "Medium",
+            "table_capacity": 6,
+            "status": "Booked"
+        }
+    ],
+    "Big": [
+        {
+            "table_id": "7837",
+            "table_type": "Big",
+            "table_capacity": 10,
+            "status": "Booked",
+            "date": "2026-11-22 20:49:33.274171"
+        },
+        {
+            "table_id": "1be8",
+            "table_type": "Big",
+            "table_capacity": 12,
+            "status": "Available",
+            "date": "2026-11-24 20:51:09.010110"
+        }
+    ]
+}
