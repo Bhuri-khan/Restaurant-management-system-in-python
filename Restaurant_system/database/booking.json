@@ -1,10 +1,14 @@
 [
     {
-        "table_id": "4213",
+        "table_id": "b8e6",
         "table_type": "small",
-        "table_capacity": 6,
-        "customer_id": "aff89f0f-",
-        "customer_name": "bhuri",
+        "table_capacity": 4,
+        "customer_id": "7a81dc29-",
+        "customer_name": "yesna",
+        "date": "9-12-2026",
+        "start_time": "1:00 pm",
+        "duration": 2,
+        "end_time": "09-12-2026 03:00 PM",
         "status": "Booked"
     }
 ]

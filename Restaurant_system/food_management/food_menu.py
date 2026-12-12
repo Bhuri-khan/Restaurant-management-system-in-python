@@ -93,14 +93,7 @@ class Add_food:
         with open("Restaurant_system/database/food.json", "w") as file:
             json.dump(data, file, indent=4)
 
-        print("Food Added Successfully!")
-
-
-
-
-
-import json
-import datetime
+        print("Food Added Successful")
 
 
 class View_food:

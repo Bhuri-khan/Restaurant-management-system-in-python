@@ -17,7 +17,7 @@
             "table_id": "b8e6",
             "table_type": "Small",
             "table_capacity": 4,
-            "status": "Available",
+            "status": "Booked",
             "date": "2026-11-25 10:36:33.006537"
         },
         {
@@ -26,6 +26,27 @@
             "table_capacity": 4,
             "status": "Booked",
             "date": "2026-11-27 10:50:14.659912"
+        },
+        {
+            "table_id": "d5a2",
+            "table_type": "Small",
+            "table_capacity": 4,
+            "status": "Available",
+            "date": "2026-11-27 11:56:15.622106"
+        },
+        {
+            "table_id": "0d0d",
+            "table_type": "Small",
+            "table_capacity": 6,
+            "status": "Booked",
+            "date": "2026-11-27 12:02:34.198490"
+        },
+        {
+            "table_id": "e9e2",
+            "table_type": "Small",
+            "table_capacity": 4,
+            "status": "Available",
+            "date": "2026-12-08 11:50:01.698866"
         }
     ],
     "Medium": [

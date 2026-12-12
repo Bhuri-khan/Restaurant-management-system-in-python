@@ -82,3 +82,14 @@
 [2026-11-27 10:43:34.840172] [ERROR] - Name - invalid your name 
 [2026-11-27 10:50:14.671349] [ERROR] -  Table Added in Successfully. Small
 [2026-11-27 10:52:18.813411] [ERROR] - Order Create Successful - EEC48B04
+[2026-11-27 11:56:15.626560] [ERROR] -  Table Added in Successfully. Small
+[2026-11-27 11:57:14.584591] [ERROR] - Table Booking - Invalid Time
+[2026-11-27 12:02:13.193381] [ERROR] - Table Booking - Table Data is not found
+[2026-11-27 12:02:34.201419] [ERROR] -  Table Added in Successfully. Small
+[2026-11-27 12:03:35.587794] [ERROR] - Table Booking - Invalid Time
+[2026-11-27 12:03:51.639928] [Error] - Table Booking - Table Booked Successful
+[2026-12-08 11:50:01.713421] [ERROR] -  Table Added in Successfully. Small
+[2026-12-08 11:51:34.543034] [ERROR] - Table Booking - Table Type - Maximum 3 Character Allow
+[2026-12-08 11:52:12.573873] [ERROR] - Table Booking - Booking Date - Back Date is Not Allow
+[2026-12-08 11:53:31.829892] [ERROR] - Table Booking - Invalid Time
+[2026-12-08 11:54:03.851827] [Error] - Table Booking - Table Booked Successful

@@ -22,5 +22,13 @@
         "password": "98870801",
         "date_time": "2026-11-27 10:44:48.501036",
         "role": "staff"
+    },
+    {
+        "uid": "b713",
+        "name": "bhuri",
+        "email": "bhuri@gmail.com",
+        "password": "123456",
+        "date_time": "2026-12-09 15:29:50.102918",
+        "role": "staff"
     }
 ]
